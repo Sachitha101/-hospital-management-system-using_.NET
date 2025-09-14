@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppTitle" xml:space="preserve"><value>Hospital Diet Manager</value></data>
+  <data name="Language" xml:space="preserve"><value>Language</value></data>
+  <data name="Patient" xml:space="preserve"><value>Patient</value></data>
+  <data name="Date" xml:space="preserve"><value>Date</value></data>
+  <data name="AddFood" xml:space="preserve"><value>Add Food</value></data>
+  <data name="SaveEntry" xml:space="preserve"><value>Save Entry</value></data>
+  <data name="GenerateReport" xml:space="preserve"><value>Generate Report</value></data>
+  <data name="Food" xml:space="preserve"><value>Food</value></data>
+  <data name="Portion" xml:space="preserve"><value>Portion</value></data>
+  <data name="Calories" xml:space="preserve"><value>Calories</value></data>
+  <data name="Protein" xml:space="preserve"><value>Protein</value></data>
+  <data name="Carbs" xml:space="preserve"><value>Carbs</value></data>
+  <data name="Fat" xml:space="preserve"><value>Fat</value></data>
+  <data name="TotalCalories" xml:space="preserve"><value>Total Calories</value></data>
+  <data name="TotalProtein" xml:space="preserve"><value>Total Protein</value></data>
+  <data name="TotalCarbs" xml:space="preserve"><value>Total Carbs</value></data>
+  <data name="TotalFat" xml:space="preserve"><value>Total Fat</value></data>
+  <data name="SummaryFormat" xml:space="preserve"><value>Total: {0:F0} kcal, Protein {1:F1}g, Carbs {2:F1}g, Fat {3:F1}g</value></data>
+  <data name="SelectPatientFirst" xml:space="preserve"><value>Please select a patient first.</value></data>
+  <data name="Saved" xml:space="preserve"><value>Saved successfully.</value></data>
+  <data name="DetailsLabel" xml:space="preserve"><value>Details</value></data>
+  <data name="NoVitals" xml:space="preserve"><value>No vitals recorded.</value></data>
+  <data name="TodaysDietTotals" xml:space="preserve"><value>Today's Diet Totals</value></data>
+  <data name="NoDietToday" xml:space="preserve"><value>No diet entries today.</value></data>
+  <data name="StatusHealthy" xml:space="preserve"><value>Status: Healthy</value></data>
+  <data name="StatusAttention" xml:space="preserve"><value>Status: Requires Attention</value></data>
+  <data name="ErrorGenerateReport" xml:space="preserve"><value>Unable to generate report.</value></data>
+</root>
